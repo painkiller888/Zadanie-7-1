@@ -1,0 +1,55 @@
+{
+  "todos": [
+    {
+      "id": "8d23",
+      "title": "Привет",
+      "completed": false
+    },
+    {
+      "id": "1ef9",
+      "title": "Пока",
+      "completed": false
+    },
+    {
+      "id": "eaa7",
+      "title": "Гляди",
+      "completed": false
+    },
+    {
+      "id": "25fa",
+      "title": "Привет",
+      "completed": false
+    },
+    {
+      "id": "a1f5",
+      "title": "Пока",
+      "completed": false
+    },
+    {
+      "id": "9537",
+      "title": "Привет",
+      "completed": false
+    },
+    {
+      "id": "7cc8",
+      "title": "Пока",
+      "completed": true
+    },
+    {
+      "id": "dd5a",
+      "title": "Пока",
+      "completed": true
+    },
+    {
+      "id": "2fe2",
+      "title": "Привет",
+      "completed": false
+    },
+    {
+      "id": "8d38",
+      "title": "Пока",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
